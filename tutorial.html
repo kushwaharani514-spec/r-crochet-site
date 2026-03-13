@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>R.CROCHET — How to Use</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">R.CROCHET</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="tutorial.html">How to Use</a>
+      <a href="instagram.html">Instagram</a>
+      <a href="policy.html">Security & Policy</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>How to Use Our Crochet Products</h1>
+    <p>Click any image to open step-by-step instructions or a short demo.</p>
+
+    <section class="gallery">
+      <figure class="thumb">
+        <img src="assets/img/tutorial-1.jpg" alt="Step 1" data-step="1" class="clickable">
+        <figcaption>Step 1: Unpack</figcaption>
+      </figure>
+      <figure class="thumb">
+        <img src="assets/img/tutorial-2.jpg" alt="Step 2" data-step="2" class="clickable">
+        <figcaption>Step 2: Prepare</figcaption>
+      </figure>
+      <figure class="thumb">
+        <img src="assets/img/tutorial-3.jpg" alt="Step 3" data-step="3" class="clickable">
+        <figcaption>Step 3: Use</figcaption>
+      </figure>
+    </section>
+
+    <div id="stepModal" class="modal hidden">
+      <div class="modal-content">
+        <button class="modal-close" id="closeStep">&times;</button>
+        <div id="stepContent"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

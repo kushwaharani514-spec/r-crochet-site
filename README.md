@@ -1,2 +1,6 @@
-# r-crochet-site
-crochet product made by hand which can never be replace by artififcal product .it have it own essense 
+# R.CROCHET Demo Site
+
+- **Colors:** light peach text, light lavender background.
+- Open `index.html` with Live Server in VS Code or push to GitHub Pages.
+- Replace images in `assets/img/` with your product photos.
+- This is a static demo. For real orders, add a secure backend and payment integration.
